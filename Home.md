@@ -1,1 +1,1 @@
-# Qbox First-Principles Molecular Dynamics
+# Qbox Wiki
